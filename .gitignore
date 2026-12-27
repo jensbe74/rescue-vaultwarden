@@ -1,0 +1,54 @@
+# Python & virtuelle Umgebungen
+__pycache__/
+*.py[cod]
+*$py.class
+.build-venv/
+.venv/
+venv/
+
+# Build-Artefakte
+build/
+dist/
+dist-exe/
+*.spec
+
+# Vaultwarden-Datenbanken, Backups & Anhaenge (niemals committen!)
+vaultwarden-db/
+attachments/
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+*.tar
+*.tar.gz
+*.tgz
+*.tar.age
+*.age
+
+# Secrets, Schluessel & lokale Umgebungsvariablen
+.env
+.env.*
+!.env.example
+secrets.json
+*.key
+*.pem
+*.cert
+*.crt
+*.p12
+*.pfx
+*schluessel*.txt
+*age-key*
+
+# Versehentliche unverschluesselte Exporte
+*.json
+*.csv
+exports/
+
+# Betriebssystem & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
