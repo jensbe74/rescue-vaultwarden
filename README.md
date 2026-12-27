@@ -105,3 +105,9 @@ Successfully verified against a real Vaultwarden database (PBKDF2, 600,000 itera
 ## Scripting / Non-Interactive Password Input
 
 `--password-stdin` reads the master password from the first line of `stdin` (UTF-8; never pass passwords as CLI arguments). Without this flag, interactive hidden terminal input is required.
+
+## License
+
+Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE) — free for personal, educational, and other noncommercial use; commercial use is not permitted without permission.
+
+Required Notice: Copyright jensbe74 (https://github.com/jensbe74/rescue-vaultwarden)

@@ -120,3 +120,9 @@ SmartScreen oder Virenscanner können warnen. Wer dem nicht traut, baut sie aus 
 
 `--password-stdin` liest das Master-Passwort aus der ersten Zeile von `stdin` (UTF-8; nie als Argument übergeben). Ohne diese
 Option verlangt die verdeckte Eingabe ein echtes Terminal.
+
+## Lizenz
+
+Lizenziert unter der [PolyForm Noncommercial License 1.0.0](LICENSE) — frei für private, Bildungs- und sonstige nicht-kommerzielle Zwecke; kommerzielle Nutzung ist ohne Erlaubnis nicht gestattet.
+
+Required Notice: Copyright jensbe74 (https://github.com/jensbe74/rescue-vaultwarden)
